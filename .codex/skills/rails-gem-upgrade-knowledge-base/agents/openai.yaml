@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rails Gem Upgrade Knowledge Base"
+  short_description: "gem更新調査用の共有契約・テンプレート・reference資産"
+  default_prompt: "Use $rails-gem-upgrade-knowledge-base to inspect the local contracts, templates, and gem reference entrypoints for Rails gem upgrade research."
+policy:
+  allow_implicit_invocation: true

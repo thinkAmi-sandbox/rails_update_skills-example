@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rails Gem Reference Author"
+  short_description: "gem更新調査用referenceを契約とテンプレートで保守する"
+  default_prompt: "Use $rails-gem-upgrade-reference-author to add or update gem upgrade references in the local knowledge-base for rails/devise/doorkeeper."
+policy:
+  allow_implicit_invocation: true

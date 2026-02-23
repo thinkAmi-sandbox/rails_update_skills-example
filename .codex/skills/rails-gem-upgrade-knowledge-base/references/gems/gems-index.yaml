@@ -1,0 +1,14 @@
+schema_version: 1
+gems:
+  rails:
+    entrypoint: rails/index.md
+    layout: versioned
+    notes: "Railsは版差分が大きいため common + version files を想定"
+  devise:
+    entrypoint: devise/index.md
+    layout: versioned
+    notes: "初期はcommon中心。必要時に devise_<major>_<minor>.md を追加"
+  doorkeeper:
+    entrypoint: doorkeeper/index.md
+    layout: versioned
+    notes: "初期はcommon中心。必要時に doorkeeper_<major>_<minor>.md を追加"
