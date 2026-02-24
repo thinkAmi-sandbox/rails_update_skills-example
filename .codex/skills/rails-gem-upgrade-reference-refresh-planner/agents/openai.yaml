@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rails Gem Reference Refresh Planner"
+  short_description: "Gemfile.lockとKBからauthor向け更新ジョブを計画する"
+  default_prompt: "Use $rails-gem-upgrade-reference-refresh-planner to plan refresh jobs for rails/devise/doorkeeper references based on this repository's Gemfile.lock and the local knowledge-base."
+policy:
+  allow_implicit_invocation: true
